@@ -50,3 +50,7 @@ It seems a recommended cheap USB2.0/3.0 Controller is the "NEC uPD720202 / NEC R
 Which can be found for example on:
 http://www.amazon.com/dp/B00ID0C4GC/ref=cm_sw_su_dp
 
+Anyway more feedback are welcome about those cheap PCIe USB2.0/3.0 controller work fine with AirSpy (especially with Windows, Linux & MacOS).
+
+
+
