@@ -2,7 +2,7 @@ This page provides some quick tips on troubleshooting problems.
 
 Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5MSPS) are mainly related to USB controller or/and CPU.
 
-#Working configurations:
+#Working Configurations
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|
 |---|---|---|---|---|
 |bvernoux Asus N56VZ|Windows 7 64-bit SP1 (Build 7601)|Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3 http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Intel HM76 rev 04 (USB3.0 only)|
@@ -18,5 +18,4 @@ Post here only if minimum hardware requirements match:
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|Solution|
 |---|---|---|---|---|---|
 | [Ben Hall](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794) ASRock Z77 Extreme4|Win?|Intel Core i7-3770 CPU 3.40GHz| | | [PCIe NEC Renesas µPD720202](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/791)|
-
 
