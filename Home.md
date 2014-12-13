@@ -1,4 +1,3 @@
 Welcome to the AirSpy host wiki!
 
-USB 2.0/3.0 Controller Working fine with AirSpy:
-...
+See [Troubleshooting Wiki](https://github.com/airspy/host/wiki/Troubleshooting) if you have any issue with AirSpy or host tools.
