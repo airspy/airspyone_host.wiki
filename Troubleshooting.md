@@ -17,6 +17,6 @@ Post here only if minimum hardware requirements match:
 
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|Solution|
 |---|---|---|---|---|---|
-| [Ben Hall](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794) |Win?| ASRock Z77 Extreme4, Intel Core i7-3770 CPU 3.40GHz| | | [PCIe NEC Renesas µPD720202](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/791)|
+| [Ben Hall](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794) ASRock Z77 Extreme4|Win?|Intel Core i7-3770 CPU 3.40GHz| | | [PCIe NEC Renesas µPD720202](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/791)|
 
 
