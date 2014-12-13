@@ -41,5 +41,12 @@ Post here only if minimum hardware requirements match:
 
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|Solution|
 |---|---|---|---|---|---|
-| [Ben Hall](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794) ASRock Z77 Extreme4|Win?|Intel Core i7-3770 CPU 3.40GHz| | | [PCIe NEC Renesas µPD720202](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/791)|
+| [Ben Hall](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794) ASRock Z77 Extreme4|Win?|Intel Core i7-3770 CPU 3.40GHz| | | [PCIe NEC uPD720202](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/791)|
+
+Interesting Streaming Rate benchmarks by Ettus:
+http://www.ettus.com/kb/detail/usrp-b200-and-b210-usb-30-streaming-rate-benchmarks
+
+It seems a recommended cheap USB2.0/3.0 Controller is the "NEC uPD720202 / NEC Renesas µPD720202"
+Which can be found for example on:
+http://www.amazon.com/dp/B00ID0C4GC/ref=cm_sw_su_dp
 
