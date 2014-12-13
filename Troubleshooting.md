@@ -3,9 +3,9 @@ This page provides some quick tips on troubleshooting problems.
 Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5MSPS) are mainly related to USB controller or/and CPU.
 
 #Troubleshooting PC performance problems
+We created a set of command line utilities to help troubleshooting the performance problems.
 
 ##Windows:
-We created a set of command line utilities to help troubleshooting the performance problems.
 - Download the [latest release](https://github.com/airspy/host/releases) of the tools package
 - Open a console (cmd.exe) and run airspy_rx -r NUL -t 0
 - Leave it running for 30 seconds, then Ctrl+C
