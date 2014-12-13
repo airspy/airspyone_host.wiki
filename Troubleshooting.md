@@ -17,6 +17,6 @@ Post here only if minimum hardware requirements match:
 
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|Solution|
 |---|---|---|---|---|---|
-| https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794 | | | | |Use a PCIe NEC Renesas USB 3.0 controller|
+| [Ben Hall](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/794) | | | | | [PCIe NEC Renesas USB 3.0 controller](https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/791)|
 
 
