@@ -4,7 +4,7 @@ Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5M
 
 #Troubleshooting PC performance problems
 
-##Windows plateform:
+##Windows:
 We created a set of command line utilities to help troubleshooting the performance problems.
 - Download the [latest release](https://github.com/airspy/host/releases) of the tools package
 - Open a console (cmd.exe) and run airspy_rx -r NUL -t 0
@@ -15,7 +15,7 @@ If the average throughput is bellow 10.0 MSPS then either your USB controller ha
   - Check your anti-virus or any other CPU heavy task
   - Use a PCIe USB2.0/3.0 controller
 
-##Linux (Debian/Ubuntu...) plateform:
+##Linux (Debian/Ubuntu):
 - Build the host tools following "How to build the host software on Linux:" https://github.com/airspy/host
 - Open a shell and run airspy_rx -r /dev/null -t 0
 - Leave it running for 30 seconds, then Ctrl+C
