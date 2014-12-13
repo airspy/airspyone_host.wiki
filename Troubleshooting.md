@@ -12,5 +12,5 @@ Please update this page with your working configuration using http://www.cpuid.c
 #Problematic Configurations
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|Controller USB2.0/3.0|
 |---|---|---|---|---|
+|rfdog Compaq SystemPro|Windows 95 OSR2|486 DX2 66 (overclocked), 8 MB DRAM|Western Digital 120 MB IDE|no USB|
 
-TBD
