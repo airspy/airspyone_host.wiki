@@ -2,7 +2,31 @@ This page provides some quick tips on troubleshooting problems.
 
 Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5MSPS) are mainly related to USB controller or/and CPU.
 
+#Troubleshooting PC performance problems
+
+##Windows plateform:
+We created a set of command line utilities to help troubleshooting the performance problems.
+- Download the latest release of the tools package
+- Open a console (cmd.exe) and run airspy_rx -r NUL -t 0
+- Leave it running for 30 seconds, then Ctrl+C
+If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
+  - Use another USB port
+  - Update your USB drivers (Prefer OEM drivers to generic ones)
+  - Check your anti-virus or any other CPU heavy task
+  - Use a PCIe USB2.0/3.0 controller
+
+##Linux (Debian/Ubuntu...) plateform:
+- Build the host tools following "How to build the host software on Linux:" https://github.com/airspy/host
+- Open a shell and run airspy_rx -r /dev/null -t 0
+- Leave it running for 30 seconds, then Ctrl+C
+If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
+  - Use another USB port
+  - Update your kernel
+  - Use a PCIe USB2.0/3.0 controller
+
 #Working Configurations
+Please report only common PC configuration we shall avoid to have more than 50 configurations here.
+
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|
 |---|---|---|---|---|
 |bvernoux Asus N56VZ|Windows 7 64-bit SP1 (Build 7601)|Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3 http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Intel HM76 rev 04 (USB3.0 only)|
