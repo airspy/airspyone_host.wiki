@@ -5,6 +5,6 @@ Most common problem to use AirSpy at full speed 10MSPS (and even 2.5MSP) are mai
 #Working configurations:
 |Configuration Name|CPU-Z Validate Link|HDD (optional)|Controller or Chipset|
 |---|---|---|---|---|
-|bvernoux Asus N56VZ|http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Included in CoreI7|
+|bvernoux Asus N56VZ|http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Ivy Bridge C210|
 
 Please update this page with your working configuration using http://www.cpuid.com/softwares/cpu-z.html and Validate and post the link to validated configuration like for my configuration "bvernoux Asus N56VZ"
