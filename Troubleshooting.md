@@ -7,7 +7,7 @@ We created a set of command line utilities to help troubleshooting the performan
 
 ##Windows:
 - Download the [latest release](https://github.com/airspy/host/releases) of the tools package
-- Open a console (cmd.exe) and run airspy_rx -r NUL -t 0
+- Open a console (cmd.exe) and run `airspy_rx -r NUL -t 0`
 - Leave it running for 30 seconds, then Ctrl+C
 If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
   - Use another USB port
@@ -17,7 +17,7 @@ If the average throughput is bellow 10.0 MSPS then either your USB controller ha
 
 ##Linux (Debian/Ubuntu):
 - Build the host tools following "How to build the host software on Linux:" https://github.com/airspy/host
-- Open a shell and run airspy_rx -r /dev/null -t 0
+- Open a shell and run `airspy_rx -r /dev/null -t 0`
 - Leave it running for 30 seconds, then Ctrl+C
 If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
   - Use another USB port
@@ -29,7 +29,7 @@ Please report only common PC configuration we shall avoid to have more than 50 c
 
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|
 |---|---|---|---|---|
-|bvernoux Asus N56VZ|Windows 7 64-bit SP1 (Build 7601)|Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3 http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Intel HM76 rev 04 (USB3.0 only)|
+|bvernoux Asus N56VZ|- Windows 7 64-bit SP1(Build 7601)<br>- Ubuntu 14.04.1 LTS(kernel 3.13.0-43-generic)|Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3 http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Intel HM76 rev 04 (USB3.0 only)|
 
 Please update this page with your working configuration using http://www.cpuid.com/softwares/cpu-z.html and Validate and post the link to validated configuration like for my configuration "bvernoux Asus N56VZ"
 
