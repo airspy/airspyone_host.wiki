@@ -2,10 +2,13 @@ This page provides some quick tips on troubleshooting problems.
 
 Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5MSPS) are mainly related to USB controller or/and CPU.
 
-#Troubleshooting Linux Kernel >= 3.17 problems
-Since kernel 3.17 the kernel have intergrated SDR kernel supporting airspy (see http://palosaari.fi/linux/)
-So until we support it in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
+#Troubleshooting Linux
+- Kernel >= 3.17 problems:
+    - Since kernel 3.17 the kernel have intergrated SDR kernel supporting airspy (see http://palosaari.fi/linux/)
+    So until we support it in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
 For more details about blacklisting kernel module see https://wiki.archlinux.org/index.php/kernel_modules
+- gr-osmosdr problems:
+    - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
 
 #Troubleshooting PC performance problems
 We created a set of command line utilities to help troubleshooting the performance problems.
