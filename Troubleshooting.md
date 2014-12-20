@@ -3,11 +3,20 @@ This page provides some quick tips on troubleshooting problems.
 Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5MSPS) are mainly related to USB controller or/and CPU.
 
 #Troubleshooting Linux
-- Kernel >= 3.17 problems:
+- **Kernel >= 3.17 problems:**
     - Since kernel 3.17 the kernel have intergrated SDR kernel supporting airspy (see http://palosaari.fi/linux/)
     So until we support it in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
 For more details about blacklisting kernel module see https://wiki.archlinux.org/index.php/kernel_modules
-- gr-osmosdr problems:
+
+- **Building airspy, gr-osmosdr and gqrx:**
+    1. Download the [airspy-git](https://github.com/airspy/host.git) repository, compile it, install it
+    1. Download the [gr-osmosdr](http://git.osmocom.org/gr-osmosdr) repository, compile it, install it
+    1. Download the [gqrx](https://github.com/csete/gqrx.git) repository, compile it, install it
+    1. Get pulseaudio using standard Arch way
+    1. Configure pulseaudio (add user and group, such things)
+
+    Thanks to SegFault Post http://airspy.com/?topic=linux-airspy-gqrx/#post-658
+- **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
 
 #Troubleshooting PC performance problems
