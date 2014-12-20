@@ -15,7 +15,7 @@ For more details about blacklisting kernel module see https://wiki.archlinux.org
     1. Get pulseaudio using standard Arch way
     1. Configure pulseaudio (add user and group, such things)
 
-    Thanks to SegFault Post http://airspy.com/?topic=linux-airspy-gqrx/#post-658
+    Thanks to SEGFAULT Post http://airspy.com/?topic=linux-airspy-gqrx/#post-658
 - **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
 
