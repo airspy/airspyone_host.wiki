@@ -69,4 +69,7 @@ http://www.amazon.com/dp/B00ID0C4GC/ref=cm_sw_su_dp
 
 More feedback are welcome about those cheap PCIe USB2.0/3.0 controller to ensure they work fine with AirSpy+Host Tools (especially with Windows, Linux & MacOS).
 
+USB transfer problems with long cable can be solved using extension/repeater like this one (tested with success by superkuh):
+16ft 5M USB 2.0 A Male to A Female Active Extension / Repeater Cable (Monoprice)
+http://www.amazon.com/gp/product/B00ANARPC8/
 
