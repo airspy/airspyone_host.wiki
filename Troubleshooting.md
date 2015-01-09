@@ -54,6 +54,9 @@ If the average throughput is bellow 10.0 MSPS then either your USB controller ha
 See also [OS X: Identifying USB ports on your Mac](http://support.apple.com/en-gb/HT202875)
 and test different USB port if you have speed issue at 10MSPS
 
+ gr-osmosdr problems:
+    Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
+
 #Working Configurations
 Please report only common PC configuration we shall avoid to have more than 50 configurations here.
 
