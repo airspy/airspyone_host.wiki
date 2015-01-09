@@ -19,12 +19,6 @@ For more details about blacklisting kernel module see https://wiki.archlinux.org
 - **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
 
-#Troubleshooting OSX
-See https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
-
-See also [OS X: Identifying USB ports on your Mac](http://support.apple.com/en-gb/HT202875)
-and test different USB port if you have speed issue at 10MSPS
-
 #Troubleshooting PC performance problems
 We created a set of command line utilities to help troubleshooting the performance problems.
 
@@ -46,6 +40,19 @@ If the average throughput is bellow 10.0 MSPS then either your USB controller ha
   - Use another USB port
   - Update your kernel
   - Use a PCIe USB2.0/3.0 controller
+
+##OSX:
+For Gqrx, gr-osmosdr and AirSpy see https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
+
+- Open a shell and run `airspy_rx -r /dev/null -t 0`
+- Leave it running for 30 seconds, then Ctrl+C
+If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
+  - Use another USB port
+  - Update your kernel
+  - Use a PCIe USB2.0/3.0 controller
+
+See also [OS X: Identifying USB ports on your Mac](http://support.apple.com/en-gb/HT202875)
+and test different USB port if you have speed issue at 10MSPS
 
 #Working Configurations
 Please report only common PC configuration we shall avoid to have more than 50 configurations here.
