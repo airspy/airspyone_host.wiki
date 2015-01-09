@@ -22,6 +22,9 @@ For more details about blacklisting kernel module see https://wiki.archlinux.org
 #Troubleshooting OSX
 See https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
 
+See also [OS X: Identifying USB ports on your Mac](http://support.apple.com/en-gb/HT202875)
+and test different USB port if you have speed issue at 10MSPS
+
 #Troubleshooting PC performance problems
 We created a set of command line utilities to help troubleshooting the performance problems.
 
