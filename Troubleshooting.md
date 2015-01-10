@@ -2,12 +2,22 @@ This page provides some quick tips on troubleshooting problems.
 
 Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5MSPS) are mainly related to USB controller or/and CPU.
 
-#Troubleshooting Linux
-- **Kernel >= 3.17 problems:**
-    - Since kernel 3.17 the kernel have intergrated SDR kernel supporting airspy (see http://palosaari.fi/linux/)
-    So until we support it in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
-For more details about blacklisting kernel module see https://wiki.archlinux.org/index.php/kernel_modules
+#Troubleshooting
+We created a set of command line utilities to help troubleshooting the performance problems.
 
+##Windows:
+- **Performance problems:**
+  - Download the [latest release](https://github.com/airspy/host/releases) of the tools package
+  - Open a console (cmd.exe) and run `airspy_rx -r NUL -t 0`
+  - Leave it running for 30 seconds, then Ctrl+C
+  If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data.
+  - Possible solutions:
+    - Use another USB port
+    - Update your USB drivers (Prefer OEM drivers to generic ones)
+    - Check your anti-virus or any other CPU heavy task
+    - Use a PCIe USB2.0/3.0 controller
+
+##Linux (Debian/Ubuntu):
 - **Building airspy, gr-osmosdr and gqrx:**
     1. Download the [airspy-git](https://github.com/airspy/host.git) repository, compile it, install it
     1. Download the [gr-osmosdr](http://git.osmocom.org/gr-osmosdr) repository, compile it, install it
@@ -16,46 +26,41 @@ For more details about blacklisting kernel module see https://wiki.archlinux.org
     1. Configure pulseaudio (add user and group, such things)
 
     Thanks to SEGFAULT Post http://airspy.com/?topic=linux-airspy-gqrx/#post-658
+
+- **Performance problems:**
+  - Build the host tools following "How to build the host software on Linux:" https://github.com/airspy/host
+  - Open a shell and run `airspy_rx -r /dev/null -t 0`
+  - Leave it running for 30 seconds, then Ctrl+C
+  If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data.
+  - Possible solutions:
+    - Use another USB port
+    - Update your kernel
+    - Use a PCIe USB2.0/3.0 controller
+
+- **Kernel >= 3.17 problems:**
+    - Since kernel 3.17 the kernel have intergrated SDR kernel supporting airspy (see http://palosaari.fi/linux/)
+    So until we support it in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
+For more details about blacklisting kernel module see https://wiki.archlinux.org/index.php/kernel_modules
+
 - **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
 
-#Troubleshooting PC performance problems
-We created a set of command line utilities to help troubleshooting the performance problems.
-
-##Windows:
-- Download the [latest release](https://github.com/airspy/host/releases) of the tools package
-- Open a console (cmd.exe) and run `airspy_rx -r NUL -t 0`
-- Leave it running for 30 seconds, then Ctrl+C
-If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
-  - Use another USB port
-  - Update your USB drivers (Prefer OEM drivers to generic ones)
-  - Check your anti-virus or any other CPU heavy task
-  - Use a PCIe USB2.0/3.0 controller
-
-##Linux (Debian/Ubuntu):
-- Build the host tools following "How to build the host software on Linux:" https://github.com/airspy/host
-- Open a shell and run `airspy_rx -r /dev/null -t 0`
-- Leave it running for 30 seconds, then Ctrl+C
-If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
-  - Use another USB port
-  - Update your kernel
-  - Use a PCIe USB2.0/3.0 controller
-
 ##OSX:
-For Gqrx, gr-osmosdr and AirSpy see https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
+- For Gqrx, gr-osmosdr and AirSpy see https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
 
-- Open a shell and run `airspy_rx -r /dev/null -t 0`
-- Leave it running for 30 seconds, then Ctrl+C
-If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data. Possible solutions:
-  - Use another USB port
-  - Update your kernel
-  - Use a PCIe USB2.0/3.0 controller
-
-See also [OS X: Identifying USB ports on your Mac](http://support.apple.com/en-gb/HT202875)
+- **Performance problems:**
+  - Open a shell and run `airspy_rx -r /dev/null -t 0`
+  - Leave it running for 30 seconds, then Ctrl+C
+  If the average throughput is bellow 10.0 MSPS then either your USB controller has problems or you CPU can’t process the data.
+  - Possible solutions:
+    - Use another USB port
+    - Update your kernel
+    - Use a PCIe USB2.0/3.0 controller
+    - See also [OS X: Identifying USB ports on your Mac](http://support.apple.com/en-gb/HT202875)
 and test different USB port if you have speed issue at 10MSPS
 
- gr-osmosdr problems:
-    Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
+- **gr-osmosdr problems:**
+    - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
 
 #Working Configurations
 Please report only common PC configuration we shall avoid to have more than 50 configurations here.
