@@ -17,6 +17,7 @@ We created a set of command line utilities to help troubleshooting the performan
     - Use a PCIe USB2.0/3.0 controller
 
 ##Linux (Debian/Ubuntu):
+Ubuntu users: 14.04 LTS (Trusty) is highly recommended.
 - **Building airspy, gr-osmosdr and gqrx:**
     1. Download the [airspy-git](https://github.com/airspy/host.git) repository, compile it, install it
     1. Download the [gr-osmosdr](http://git.osmocom.org/gr-osmosdr) repository, compile it, install it
