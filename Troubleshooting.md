@@ -43,7 +43,7 @@ Ubuntu users: 14.04 LTS (Trusty) is highly recommended.
 For more details about blacklisting kernel module see https://wiki.archlinux.org/index.php/kernel_modules
 
     - Ubuntu 15.x  or more (Kernel >= 3.17) blacklist airspy driver:<br>
-> echo “blacklist airspy” |sudo tee /etc/modprobe.d/airspy-blacklist.conf ; sudo rmmod airspy
+> echo blacklist airspy |sudo tee /etc/modprobe.d/airspy-blacklist.conf ; sudo rmmod airspy
 
 - **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
