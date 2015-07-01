@@ -13,6 +13,7 @@ We created a set of command line utilities to help troubleshooting the performan
   - Possible solutions:
     - Use another USB port
     - Update your USB drivers (Prefer OEM drivers to generic ones)
+      - See https://github.com/libusb/libusb/wiki/Windows for more details
     - Check your anti-virus or any other CPU heavy task
     - Use a PCIe USB2.0/3.0 controller
 
