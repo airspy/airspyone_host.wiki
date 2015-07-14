@@ -40,14 +40,20 @@ Ubuntu users: 14.04 LTS (Trusty) is highly recommended.
 
 - **Kernel >= 3.17 problems:**
     - Since kernel 3.17 the kernel have intergrated SDR kernel supporting airspy (see http://palosaari.fi/linux/)
-    So until we support it in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
+
+    - Support for linux kernel >= 3.17 (or older) is available as file patch 
+https://gist.github.com/bvernoux/3c162d655faca9ab131d#file-airspy_host_linux_kernel_driver-patch 
+This patch shall be applied on airspy library source code (https://github.com/airspy/host/blob/linux_kernel_driver/libairspy/src/airspy.c) and avoid to blacklist airspy driver like described hereafter.
+
+      - So until we support it officially in airspy lib it shall be disabled/blacklisted in order to use airspy tools, gr-osmosdr, GRC, gqrx and other linux tools.
 For more details about blacklisting kernel module see https://wiki.archlinux.org/index.php/kernel_modules
 
-    - Ubuntu 15.x  or more (Kernel >= 3.17) blacklist airspy driver:<br>
+      - Ubuntu 15.x  or more (Kernel >= 3.17) blacklist airspy driver:<br>
 > echo blacklist airspy |sudo tee /etc/modprobe.d/airspy-blacklist.conf ; sudo rmmod airspy
 
 - **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
+    - "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" problem is fixed since airspy firmware v1.0.0-rc6 see https://github.com/airspy/firmware/releases
 
 ##OSX:
 - For Gqrx, gr-osmosdr and AirSpy see https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
@@ -65,6 +71,7 @@ and test different USB port if you have speed issue at 10MSPS
 
 - **gr-osmosdr problems:**
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
+    - "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" problem is fixed since airspy firmware v1.0.0-rc6 see https://github.com/airspy/firmware/releases
 
 #Working Configurations
 Please report only common PC configuration we shall avoid to have more than 50 configurations here.
