@@ -125,4 +125,4 @@ Thanks to Martin post http://airspy.com/forums/topic/airspy-clock-input/#post-33
 [4 Port PCI Express (PCIe) SuperSpeed USB 3.0 Card Adapter w/ 4 Dedicated 5Gbps Channels - UASP - SATA / LP4 Power](http://www.amazon.com/Express-SuperSpeed-Adapter-Dedicated-Channels/dp/B00HJZEA2S/ref=sr_1_1?s=pc&ie=UTF8&qid=1443638124&sr=1-1&keywords=multiple+usb+3.0+controller)
 * Recommended from AirSpy forum user scancapecod (see http://airspy.com/forums/topic/thoughts/#post-181)
 * It is heavily recommended to have a high end PC at least CoreI7 in order to use multiple AirSpy at same time on the same PC
-* For example with a CoreI7-3630QM @2.4GHz (4cores), SDR# use about 10% CPU with 10MSPS with 64K FFT and FM stereo
+* For example with a CoreI7-3630QM @2.4GHz (4cores), SDR# use about 10% CPU with 10MSPS with 32K FFT and FM stereo
