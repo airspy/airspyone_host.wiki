@@ -4,4 +4,4 @@
   * [OSX](https://github.com/airspy/host/wiki/Troubleshooting#osx)
   * [Working-configurations](https://github.com/airspy/host/wiki/Troubleshooting#working-configurations)
   * [How-to-check-external-clock-is-active](https://github.com/airspy/host/wiki/Troubleshooting#how-to-check-external-clock-is-active)
-  * [Using multiple AirSpy](https://github.com/airspy/host/wiki/Troubleshooting#using-multiple-airspy-in-the-same-pc-requires-pcie)
+  * [Using multiple AirSpy](https://github.com/airspy/host/wiki/Troubleshooting#using-multiple-airspy)
