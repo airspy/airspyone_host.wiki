@@ -120,7 +120,7 @@ The Airspy only checks for a valid external 10MHz 3.3v CMOS clock once while it 
 
 Thanks to Martin post http://airspy.com/forums/topic/airspy-clock-input/#post-3335
 
-# Using multiple AirSpy in the same PC (requires PCIe)
+# Using multiple AirSpy
 
 [4 Port PCI Express (PCIe) SuperSpeed USB 3.0 Card Adapter w/ 4 Dedicated 5Gbps Channels - UASP - SATA / LP4 Power](http://www.amazon.com/Express-SuperSpeed-Adapter-Dedicated-Channels/dp/B00HJZEA2S/ref=sr_1_1?s=pc&ie=UTF8&qid=1443638124&sr=1-1&keywords=multiple+usb+3.0+controller)
 * Recommended from AirSpy forum user scancapecod (see http://airspy.com/forums/topic/thoughts/#post-181)
