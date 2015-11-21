@@ -108,17 +108,17 @@ http://www.amazon.com/gp/product/B00ANARPC8/
 # How to check external clock is active
 
 To check if the external clock was active while the Airspy was powered on the following command can be used:
-“airspy_si5351c -n 0 -r”
 
-If bit 4 is set then it is not using the clockin (internal TCXO is the active clock)
-[ 0] -> 0x11
-And if bit 4 is clear then it is using the clockin (external clock is the active clock)
-[ 0] -> 0x01
+    airspy_si5351c -n 0 -r
 
-The first nibble is bits 7-4 and the second nibble is bits 3-0, which had me confused for a bit, pun intended.
+    If bit 4 is set then it is not using the clockin (internal TCXO is the active clock)
+    [ 0] -> 0x11
+    And if bit 4 is clear then it is using the clockin (external clock is the active clock)
+    [ 0] -> 0x01
+
+The first nibble is bits 7-4 and the second nibble is bits 3-0, which can be confusing.
 The Airspy only checks for a valid external 10MHz 3.3v CMOS clock once while it is being powered on.
 
-Thanks to Martin post http://airspy.com/forums/topic/airspy-clock-input/#post-3335
 
 # Using multiple AirSpy
 Multiple AirSpy use case is mainly for Coherent Receiver Array, Direction Finding, Passive Radar ... which requires to have multiple AirSpy running at same time (on the same PC).
