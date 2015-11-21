@@ -111,13 +111,14 @@ To check if the external clock was active while the Airspy was powered on the fo
 
     airspy_si5351c -n 0 -r
 
-    If bit 4 is set then it is not using the clockin (internal TCXO is the active clock)
+    If bit 4 is set then it is not using the clockin (TCXO is active clock)
     [ 0] -> 0x11
-    And if bit 4 is clear then it is using the clockin (external clock is the active clock)
+    And if bit 4 is clear then it is using the clockin (ext clock is active clock)
     [ 0] -> 0x01
 
 The first nibble is bits 7-4 and the second nibble is bits 3-0, which can be confusing.
 The Airspy only checks for a valid external 10MHz 3.3v CMOS clock once while it is being powered on.
+For technical details about the CLKIN Loss Of Signal register query in the command above see section "8.1. Register Map Summary" and section "9. Register Descriptions" of [Silabs AN619 - Manually Generating an Si5351 Register Map](https://www.silabs.com/Support%20Documents/TechnicalDocs/AN619.pdf).
 
 
 # Using multiple AirSpy
