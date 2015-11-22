@@ -120,6 +120,8 @@ The first nibble is bits 7-4 and the second nibble is bits 3-0, which can be con
 The Airspy only checks for a valid external 10MHz 3.3v CMOS clock once while it is being powered on.
 For technical details about the CLKIN Loss Of Signal register query in the command above see section "8.1. Register Map Summary" and section "9. Register Descriptions" of [Silabs AN619 - Manually Generating an Si5351 Register Map](https://www.silabs.com/Support%20Documents/TechnicalDocs/AN619.pdf).
 
+Questions & Answers about External Clock:
+https://uk.groups.yahoo.com/neo/groups/airspy/conversations/messages/2397
 
 # Using multiple AirSpy
 Multiple AirSpy use case is mainly for Coherent Receiver Array, Direction Finding, Passive Radar ... which requires to have multiple AirSpy running at same time (on the same PC).
