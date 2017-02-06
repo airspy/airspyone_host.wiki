@@ -73,7 +73,7 @@ and test different USB port if you have speed issue at 10MSPS
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
     - "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" problem is fixed since airspy firmware v1.0.0-rc6 see https://github.com/airspy/firmware/releases
 
-#VMWare Linux issue and workaround
+#VMWare Linux
 Unable to enumerate product, serial, and manufacturer when connected to VMWare VM (Linux)
 * See issue https://github.com/airspy/host/issues/40
 
