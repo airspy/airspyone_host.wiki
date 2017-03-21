@@ -4,7 +4,7 @@ Most common problem to use AirSpy at full speed 10MSPS(320Mbit/s) (and even 2.5M
 
 We created a set of command line utilities to help troubleshooting the performance problems.
 
-##Windows:
+## Windows:
 - **Performance problems:**
   - Download the [latest release](https://github.com/airspy/host/releases) of the tools package
   - Open a console (cmd.exe) and run `airspy_rx -r NUL -t 0`
@@ -17,7 +17,7 @@ We created a set of command line utilities to help troubleshooting the performan
     - Check your anti-virus or any other CPU heavy task
     - Use a PCIe USB2.0/3.0 controller
 
-##Linux (Debian/Ubuntu):
+## Linux (Debian/Ubuntu):
 Ubuntu users: 14.04 LTS (Trusty) is highly recommended.
 - **Building airspy, gr-osmosdr and gqrx:**
     1. Download the [airspy-git](https://github.com/airspy/host.git) repository, compile it, install it
@@ -55,7 +55,7 @@ For more details about blacklisting kernel module see https://wiki.archlinux.org
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
     - "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" problem is fixed since airspy firmware v1.0.0-rc6 see https://github.com/airspy/firmware/releases
 
-##OSX:
+## OSX:
 - For Gqrx, gr-osmosdr and AirSpy see https://groups.google.com/forum/#!topic/gqrx/u4duL8iPva0
 
 - **Performance problems:**
@@ -73,7 +73,7 @@ and test different USB port if you have speed issue at 10MSPS
     - Use latest trunk for gr-osmosdr with at least this fix http://cgit.osmocom.org/gr-osmosdr/commit/?id=46bb1ad1a08b44f9c06dd2bf099731aa3bc0e995 else you will have error "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" on some airspy firmware (>0.9.9).
     - "FATAL: Failed to open AirSpy device (-5) AIRSPY_ERROR_NOT_FOUND" problem is fixed since airspy firmware v1.0.0-rc6 see https://github.com/airspy/firmware/releases
 
-#VMWare Linux
+# VMWare Linux
 Unable to enumerate product, serial, and manufacturer when connected to VMWare VM (Linux)
 * See issue https://github.com/airspy/host/issues/40
 
@@ -82,7 +82,7 @@ A fix which is reported as working with Kali Linux VM (Linux kalivm 4.8.0-kali1-
 
 For more details see also https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=774
 
-#Working Configurations
+# Working Configurations
 Please report only common PC configuration we shall avoid to have more than 50 configurations here.
 
 |Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|
@@ -91,7 +91,7 @@ Please report only common PC configuration we shall avoid to have more than 50 c
 
 Please update this page with your working configuration using http://www.cpuid.com/softwares/cpu-z.html and Validate and post the link to validated configuration like for my configuration "bvernoux Asus N56VZ"
 
-#Problematic Configurations
+# Problematic Configurations
 Post here only if minimum hardware requirements match:
 - 3rd gen Intel i3 2.4 GHz CPU or equivalent
 - 2GB of RAM (to run your own OS, airspy barely needs 1MB of memory)
