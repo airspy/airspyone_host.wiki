@@ -82,15 +82,6 @@ A fix which is reported as working with Kali Linux VM (Linux kalivm 4.8.0-kali1-
 
 For more details see also https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=774
 
-# Working Configurations
-Please report only common PC configuration we shall avoid to have more than 50 configurations here.
-
-|Configuration Name|OS|CPU/RAM and/or CPU-Z Validate Link|HDD (optional)|USB2.0/3.0 Controller|
-|---|---|---|---|---|
-|bvernoux Asus N56VZ|- Windows 7 64-bit SP1(Build 7601)<br>- Ubuntu 14.04.1 LTS(kernel 3.13.0-43-generic)|Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3 http://valid.x86.fr/rm6x5u|Samsung SSD 840 PRO Series 240GB|Intel HM76 rev 04 (USB3.0 only)|
-
-Please update this page with your working configuration using http://www.cpuid.com/softwares/cpu-z.html and Validate and post the link to validated configuration like for my configuration "bvernoux Asus N56VZ"
-
 # Problematic Configurations
 Post here only if minimum hardware requirements match:
 - 3rd gen Intel i3 2.4 GHz CPU or equivalent
