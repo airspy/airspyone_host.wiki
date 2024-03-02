@@ -8,7 +8,7 @@ See [Troubleshooting Wiki](https://github.com/airspy/host/wiki/Troubleshooting) 
 ```
 Specify either read or write option.
 Usage:
-        -r: Read and display calibration data.`
+        -r: Read and display calibration data.
         -w <calibration in ppb>: Erase and Write calibration in ppb.
 ```
 See code https://github.com/airspy/airspyone_host/blob/master/airspy-tools/src/airspy_calibrate.c
