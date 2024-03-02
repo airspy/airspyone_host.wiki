@@ -13,10 +13,10 @@ Usage:
 ```
 See code https://github.com/airspy/airspyone_host/blob/master/airspy-tools/src/airspy_calibrate.c
 
-Frequency correction to ppb algorithm:
-* ppb = (actual_freq_MHz - observed_freq_MHz) / actual_freq_MHz)*1e9
+#### Frequency correction to ppb algorithm
+* `ppb = ((actual_freq_MHz - observed_freq_MHz) / actual_freq_MHz) * 1e9`
 
-Example usage:
+#### Example usage:
 
 The `airspy_calibrate` tool will erase previous calibration and write the new one with your provided ppb value (+ or - accepted of course)
 
